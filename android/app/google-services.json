@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "740294142787",
+    "firebase_url": "https://agenticappmanager-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "agenticappmanager",
+    "storage_bucket": "agenticappmanager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740294142787:android:ec9cf45a2a3707f09c9df6",
+        "android_client_info": {
+          "package_name": "puni.com.flutter_unit_test_microsoft_clarity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDK0H6LjidLcKiaofNmJv3ci1cusjh4KN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
